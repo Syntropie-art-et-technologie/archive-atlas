@@ -77,7 +77,7 @@ Le démonstrateur travaille sur des ressources déjà numérisées. Les métadon
 
 ### Applications commerciales
 
-C'est le socle de l'offre **Syntropie Archives intelligentes** : retrouver en quelques secondes toutes les expositions ayant mobilisé une technologie, les artistes associés, les documents de production et les partenaires historiques d'une institution. L'indicateur suivi est le temps nécessaire pour retrouver une ressource. Les budgets de la spécification d'origine sont des estimations à vérifier : syntropie.art@gmail.com.
+C'est le socle de l'offre **Syntropie Archives intelligentes** : retrouver en quelques secondes toutes les expositions ayant mobilisé une technologie, les artistes associés, les documents de production et les partenaires historiques d'une institution. L'indicateur suivi est le temps nécessaire pour retrouver une ressource. Pour un périmètre et un budget adaptés à votre système : syntropie.art@gmail.com.
 
 ---
 
